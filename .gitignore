@@ -1,4 +1,11 @@
-../.idea/
+# IDE
+.idea/
+
+# Local runtime data
+uploads/
+.env
+
+# Build output
 *.exe
 *.test
 *.out
